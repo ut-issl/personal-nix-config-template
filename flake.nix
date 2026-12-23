@@ -58,7 +58,7 @@
               local.desktop.enable = enableDesktop;
               home = {
                 inherit username homeDirectory;
-                stateVersion = "26.05";
+                stateVersion = "26.11";
               };
             }
           ]
