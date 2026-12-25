@@ -29,16 +29,16 @@
         "nixpkgs-unstable": "nixpkgs-unstable"
       },
       "locked": {
-        "lastModified": 1797859490,
-        "narHash": "sha256-lgpLzECTFfmj+AoI9CV2CdnNzIWz7jV4IR76hNmkvhA=",
+        "lastModified": 1798079757,
+        "narHash": "sha256-HebtpELS4FGxEKp6ehhGe7HaJbkTn9gJW6rlV2tEovE=",
         "owner": "ut-issl",
         "repo": "issl-environment",
-        "rev": "f3949a1cc1f148c912c8ebc3933d723e82fa3678",
+        "rev": "7cfd10660462524edbf850b69ea0c17f984cea52",
         "type": "github"
       },
       "original": {
         "owner": "ut-issl",
-        "ref": "v0.17.2",
+        "ref": "v0.19.0",
         "repo": "issl-environment",
         "type": "github"
       }
